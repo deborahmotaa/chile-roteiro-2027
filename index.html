@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#08050C">
+<title>Chile 2027 · Roteiro de Alta Gama · Deborah &amp; Kaique</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Lato',sans-serif;background:#08050C;color:#1a1208;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+:root{
+  --c0:#7B4FA8;--c1:#B85C28;--c2:#1B4F9C;
+  --c3:#2E7BBF;--c4:#8B1A28;--c5:#2A7A3C;
+  --gold:#C9A84C;--gold-l:#E2C06A;
+  --cr:#F7F2E7;--crm:#EDE4D0;--sand:#D4C4A0;
+  --tx:#1A1208;--txm:#4A3A28;--txl:#7A6A58;
+  --wine:#7B1020;
+}
+#stars{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;gap:10px;
+  padding:.8rem 1.8rem;
+  background:rgba(8,5,12,.92);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(201,168,76,.15);
+}
+.nlogo{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:600;color:var(--gold);white-space:nowrap;letter-spacing:.5px;flex-shrink:0}
+.ndays{display:flex;gap:4px;flex:1;justify-content:center;flex-wrap:wrap}
+.dpill{
+  background:transparent;border:1px solid rgba(255,255,255,.12);
+  color:rgba(255,255,255,.48);
+  padding:3px 10px;border-radius:20px;
+  font-family:'Lato',sans-serif;font-size:10px;font-weight:700;
+  cursor:pointer;transition:all .2s;white-space:nowrap;
+}
+.dpill:hover,.dpill.on{background:var(--gold);border-color:var(--gold);color:#08050C}
+.ncurr{display:flex;gap:3px;flex-shrink:0}
+.cbtn{
+  background:transparent;border:1px solid rgba(201,168,76,.28);
+  color:rgba(201,168,76,.65);
+  padding:3px 9px;border-radius:20px;
+  font-size:9.5px;font-weight:700;cursor:pointer;
+  transition:all .2s;font-family:'Lato',sans-serif;white-space:nowrap;
+}
+.cbtn.on,.cbtn:hover{background:var(--gold);border-color:var(--gold);color:#08050C}
+
+/* HERO */
+.hero{
+  position:relative;height:100vh;min-height:620px;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,#03010A 0%,#07031A 28%,#0D0720 52%,#160A0C 100%);
+  overflow:hidden;
+}
+.hero-mtn{position:absolute;bottom:0;left:0;right:0;height:420px}
+.hero-mtn svg{display:block;width:100%;height:100%}
+.glow{
+  position:absolute;top:38%;left:50%;
+  transform:translate(-50%,-50%);
+  width:700px;height:360px;
+  background:radial-gradient(ellipse,rgba(90,10,28,.25) 0%,transparent 68%);
+  pointer-events:none;
+}
+.hcont{position:relative;z-index:5;text-align:center;padding:0 1.5rem}
+.hcont>*{animation:fU .85s ease both}
+.hflag{font-size:2rem;display:block;margin-bottom:.7rem;animation-delay:.08s;filter:drop-shadow(0 0 12px rgba(255,255,255,.22))}
+.hey{font-size:9.5px;font-weight:700;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin-bottom:.85rem;animation-delay:.2s}
+.htitle{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(3.8rem,12vw,8rem);
+  font-weight:700;line-height:.9;color:#fff;
+  margin-bottom:.5rem;animation-delay:.36s;
+  text-shadow:0 2px 50px rgba(0,0,0,.6);
+}
+.htitle em{color:var(--gold);font-style:italic}
+.hsub{font-size:.92rem;font-weight:300;color:rgba(255,255,255,.55);margin-bottom:.45rem;letter-spacing:.5px;animation-delay:.5s}
+.hcouple{font-family:'Playfair Display',serif;font-size:1rem;font-style:italic;color:rgba(201,168,76,.8);margin-bottom:2rem;animation-delay:.6s}
+.hstats{display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;margin-bottom:2.5rem;animation-delay:.72s}
+.hs{text-align:center}
+.hs-v{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:#fff;display:block;line-height:1}
+.hs-l{font-size:8px;font-weight:700;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:2px;margin-top:3px}
+.hcta{
+  display:inline-block;padding:12px 30px;
+  background:var(--gold);color:#08050C;
+  font-weight:700;font-size:11px;letter-spacing:1.8px;
+  text-transform:uppercase;border-radius:2px;
+  transition:all .2s;cursor:pointer;
+  border:none;font-family:'Lato',sans-serif;animation-delay:.85s;
+}
+.hcta:hover{background:var(--gold-l);transform:translateY(-2px)}
+.scr{
+  position:absolute;bottom:1.6rem;left:50%;
+  transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:5px;
+  animation:bob 2.2s ease-in-out infinite;
+}
+.scr span{font-size:8px;letter-spacing:3px;color:rgba(255,255,255,.18);text-transform:uppercase}
+.sline{width:1px;height:34px;background:linear-gradient(to bottom,rgba(201,168,76,.48),transparent)}
+@keyframes fU{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+/* TIMELINE */
+.tl{background:var(--crm);padding:2.2rem 1.5rem;overflow-x:auto}
+.tl-in{display:flex;align-items:center;min-width:620px;max-width:1040px;margin:0 auto}
+.ti{display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;flex-shrink:0;transition:all .2s;padding:0 .35rem}
+.ti:hover .td{transform:scale(1.18)}
+.tsep{flex:1;height:1.5px;background:var(--sand);min-width:16px}
+.td{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.05rem;transition:transform .2s;box-shadow:0 3px 14px rgba(0,0,0,.18)}
+.ti0 .td{background:var(--c0)}.ti1 .td{background:var(--c1)}.ti2 .td{background:var(--c2)}.ti3 .td{background:var(--c3)}.ti4 .td{background:var(--c4)}.ti5 .td{background:var(--c5)}
+.tn{font-size:10px;font-weight:700;color:var(--txm);text-align:center}
+.ts{font-size:9px;color:var(--txl);text-align:center}
+
+/* OVERVIEW */
+.ov{background:var(--cr);padding:4.5rem 1.5rem}
+.inn{max-width:1040px;margin:0 auto}
+.sey{font-size:9px;font-weight:700;letter-spacing:3.5px;color:var(--gold);text-transform:uppercase;margin-bottom:.4rem}
+.st{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:700;color:var(--tx);margin-bottom:1.8rem;line-height:1.2}
+.ovg{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem}
+.ovc{background:#fff;border-radius:5px;padding:1.5rem;text-align:center;border-bottom:3px solid var(--gold);box-shadow:0 2px 18px rgba(0,0,0,.055);transition:transform .2s,box-shadow .2s}
+.ovc:hover{transform:translateY(-5px);box-shadow:0 8px 28px rgba(0,0,0,.1)}
+.oi{font-size:1.7rem;margin-bottom:.6rem;display:block}
+.ov2{font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:700;color:var(--wine);display:block}
+.ol{font-size:10.5px;color:var(--txl);margin-top:3px}
+
+/* FILTER */
+.filt{
+  background:var(--cr);padding:.8rem 1.5rem;
+  border-top:1px solid var(--crm);border-bottom:1px solid rgba(0,0,0,.05);
+  position:sticky;top:57px;z-index:50;
+  display:flex;align-items:center;gap:6px;overflow-x:auto;
+}
+.fl{font-size:9px;font-weight:700;color:var(--txl);white-space:nowrap;letter-spacing:1px;text-transform:uppercase}
+.fc{
+  padding:4px 12px;border-radius:20px;
+  border:1px solid var(--sand);background:#fff;
+  font-size:10px;font-weight:700;color:var(--txm);
+  cursor:pointer;white-space:nowrap;transition:all .2s;font-family:'Lato',sans-serif;
+}
+.fc:hover,.fc.on{background:var(--tx);color:#fff;border-color:var(--tx)}
+
+/* DAYS */
+.day{
+  padding:5rem 1.5rem;
+  opacity:0;transform:translateY(24px);
+  transition:opacity .65s,transform .65s;
+}
+.day.vis{opacity:1;transform:none}
+.day:nth-child(odd){background:var(--cr)}
+.day:nth-child(even){background:var(--crm)}
+
+.dh{display:flex;align-items:flex-start;gap:1.3rem;margin-bottom:2.5rem;flex-wrap:wrap}
+.db{
+  width:56px;height:56px;border-radius:50%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  flex-shrink:0;color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.2);
+}
+.db .dn{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;line-height:1}
+.db .dl{font-size:7px;font-weight:700;letter-spacing:1px;text-transform:uppercase;opacity:.8}
+.d0 .db{background:var(--c0)}.d1 .db{background:var(--c1)}.d2 .db{background:var(--c2)}.d3 .db{background:var(--c3)}.d4 .db{background:var(--c4)}.d5 .db{background:var(--c5)}
+.dtw{flex:1;min-width:180px}
+.dtit{font-family:'Playfair Display',serif;font-size:1.75rem;font-weight:700;color:var(--tx);line-height:1.1}
+.dth{font-size:12px;color:var(--txl);margin-top:4px;font-weight:300}
+.dc{
+  padding:4.5px 12px;border-radius:20px;
+  font-size:11px;font-weight:700;color:#fff;
+  white-space:nowrap;align-self:flex-start;margin-top:4px;
+}
+.d0 .dc{background:var(--c0)}.d1 .dc{background:var(--c1)}.d2 .dc{background:var(--c2)}.d3 .dc{background:var(--c3)}.d4 .dc{background:var(--c4)}.d5 .dc{background:var(--c5)}
+
+/* ACT CARDS */
+.ag{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:.9rem}
+.ac{
+  background:#fff;border-radius:7px;
+  padding:1.1rem 1.1rem 1.1rem 1.35rem;
+  display:flex;gap:.8rem;align-items:flex-start;
+  box-shadow:0 2px 14px rgba(0,0,0,.055);
+  transition:transform .2s,box-shadow .2s;
+  position:relative;overflow:hidden;
+}
+.ac::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:7px 0 0 7px;
+}
+.d0 .ac::before{background:var(--c0)}.d1 .ac::before{background:var(--c1)}.d2 .ac::before{background:var(--c2)}.d3 .ac::before{background:var(--c3)}.d4 .ac::before{background:var(--c4)}.d5 .ac::before{background:var(--c5)}
+.ac:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.1)}
+.ai{width:38px;height:38px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.05rem;flex-shrink:0;background:var(--cr)}
+.ab{flex:1;min-width:0}
+.an{font-size:12.5px;font-weight:700;color:var(--tx);line-height:1.3}
+.ad{font-size:11px;color:var(--txl);margin-top:4px;line-height:1.55;font-weight:300}
+.af{display:flex;align-items:center;justify-content:space-between;margin-top:9px;gap:7px}
+.cat{font-size:9px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;padding:2px 7px;border-radius:3px}
+.cf{background:#FFF0E6;color:#883518}.cn{background:#EAF3DE;color:#2A560A}
+.cc{background:#EDE8F5;color:#462888}.cw{background:#FAECE7;color:#7B1020}
+.cs{background:#E6F1FB;color:#1B4F9C}.ch{background:#F5F3F0;color:#4A3A28}
+.ce{background:#EDFAF0;color:#185C26}.csk{background:#E8F0FE;color:#1B3A8C}
+.ap{font-size:12.5px;font-weight:700;color:var(--wine);white-space:nowrap}
+.ap.fr{color:#2A560A}
+
+/* GEM BADGE */
+.gem{
+  display:inline-flex;align-items:center;gap:4px;
+  background:linear-gradient(135deg,rgba(201,168,76,.12),rgba(201,168,76,.06));
+  border:1px solid rgba(201,168,76,.3);
+  color:#7A5C14;font-size:9px;font-weight:700;
+  padding:2px 7px;border-radius:3px;margin-bottom:6px;
+}
+
+/* TIP */
+.tip{
+  margin-top:1.3rem;padding:.9rem 1.1rem;
+  background:#FFFDF0;border:1px solid rgba(201,168,76,.38);
+  border-radius:6px;display:flex;gap:9px;align-items:flex-start;
+}
+.tic{font-size:.95rem;flex-shrink:0;margin-top:1px}
+.txt{font-size:11.5px;color:#5A3E10;line-height:1.65}
+
+/* GEMS STRIP */
+.gems-strip{
+  background:linear-gradient(135deg,#0D0A18,#1A0D10);
+  padding:4rem 1.5rem;
+}
+.gems-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:1rem;margin-top:1.8rem;
+}
+.gem-card{
+  border:1px solid rgba(201,168,76,.2);border-radius:7px;
+  padding:1.3rem;background:rgba(255,255,255,.03);
+  transition:border-color .2s,background .2s;
+}
+.gem-card:hover{border-color:rgba(201,168,76,.5);background:rgba(201,168,76,.04)}
+.gc-ico{font-size:1.8rem;margin-bottom:.7rem}
+.gc-title{font-family:'Playfair Display',serif;font-size:1rem;font-weight:600;color:#fff;margin-bottom:.35rem}
+.gc-desc{font-size:11px;color:rgba(255,255,255,.42);line-height:1.6;font-weight:300}
+.gc-badge{
+  margin-top:.7rem;display:inline-block;
+  font-size:9.5px;font-weight:700;padding:2px 8px;
+  border-radius:3px;background:rgba(201,168,76,.15);color:var(--gold);
+}
+
+/* TRANSPORT */
+.transp{background:#FFF9F0;padding:4.5rem 1.5rem;border-top:2px solid rgba(201,168,76,.18)}
+.tpg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1.5rem}
+.tpc{background:#fff;border-radius:7px;padding:1.2rem;border-left:4px solid var(--gold);box-shadow:0 2px 12px rgba(0,0,0,.05)}
+.tpi{font-size:1.4rem;margin-bottom:.55rem}
+.tpn{font-size:12.5px;font-weight:700;color:var(--tx);margin-bottom:.4rem}
+.tpt{font-size:11px;color:var(--txl);line-height:1.6}
+.tpp{margin-top:.7rem;font-size:12px;font-weight:700;color:var(--wine)}
+
+/* BUDGET */
+.budget{background:#08060C;padding:5rem 1.5rem}
+.budget .st{color:#fff}
+.bg{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;margin-top:1.5rem}
+.bbs{display:flex;flex-direction:column;gap:1.25rem}
+.brl{font-size:11px;font-weight:600;color:rgba(255,255,255,.58);margin-bottom:5px;display:flex;justify-content:space-between}
+.brl .bv{color:var(--gold)}
+.btr{height:7px;background:rgba(255,255,255,.07);border-radius:4px;overflow:hidden}
+.bf{height:100%;border-radius:4px;background:linear-gradient(90deg,#8B1A28,var(--gold));transform-origin:left;transform:scaleX(0);transition:transform 1.15s cubic-bezier(.16,1,.3,1)}
+.bf.anim{transform:scaleX(1)}
+.btot{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;margin-top:1.5rem}
+.btr2{display:flex;justify-content:space-between;font-size:12px;color:rgba(255,255,255,.48);margin-bottom:6px}
+.bbig{font-family:'Playfair Display',serif;font-size:1.85rem;color:var(--gold);margin-top:.35rem}
+.bnote{font-size:10px;color:rgba(255,255,255,.24);margin-top:4px;line-height:1.55}
+.btips{display:flex;flex-direction:column;gap:.9rem}
+.btp{padding:1.05rem;border:1px solid rgba(255,255,255,.06);border-radius:6px;background:rgba(255,255,255,.022)}
+.btpt{font-size:11.5px;font-weight:700;color:var(--gold);margin-bottom:4px}
+.btpx{font-size:10.5px;color:rgba(255,255,255,.4);line-height:1.65;font-weight:300}
+
+/* PACKING */
+.pack{background:var(--cr);padding:4.5rem 1.5rem}
+.pkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem;margin-top:1.5rem}
+.pkc{background:#fff;border-radius:7px;padding:1.1rem;box-shadow:0 2px 12px rgba(0,0,0,.05)}
+.pkct{font-size:10.5px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:1px;margin-bottom:.7rem}
+.pki{
+  display:flex;align-items:center;gap:.55rem;
+  padding:.28rem 0;border-bottom:1px solid #F5F2EC;cursor:pointer;
+}
+.pki:last-of-type{border-bottom:none}
+.pkb{
+  width:15px;height:15px;border-radius:3px;
+  border:1.5px solid var(--sand);flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .15s;font-size:9px;
+}
+.pki.ck .pkb{background:var(--gold);border-color:var(--gold);color:#fff}
+.pki.ck .pkl{text-decoration:line-through;color:var(--txl)}
+.pkl{font-size:11px;color:var(--txm)}
+.pkprog{margin-top:.7rem;padding-top:.65rem;border-top:1px solid #F5F2EC;font-size:10px;color:var(--txl)}
+.pkbar{height:3.5px;background:#F0ECE0;border-radius:2px;margin-top:3px;overflow:hidden}
+.pkfill{height:100%;background:var(--gold);border-radius:2px;transition:width .3s}
+
+/* FOOTER */
+footer{background:#05030A;padding:2.5rem 1.5rem;text-align:center}
+.ftit{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--gold);margin-bottom:.5rem}
+footer p{font-size:11px;color:rgba(255,255,255,.2);line-height:1.95}
+.fh{color:#C41E3A}
+
+/* ===== TABLET ===== */
+@media(max-width:900px){
+  .ag{grid-template-columns:1fr}
+  .bg{grid-template-columns:1fr}
+  .gems-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:600px){
+  /* Nav — empilha logo + dias + moeda */
+  nav{
+    flex-wrap:wrap;padding:.6rem .9rem .5rem;
+    gap:5px;justify-content:space-between;
+  }
+  .nlogo{font-size:.82rem;order:1}
+  .ncurr{order:2}
+  .cbtn{padding:2.5px 7px;font-size:8.5px}
+  .ndays{
+    order:3;width:100%;
+    justify-content:flex-start;gap:4px;
+    padding-bottom:.2rem;overflow-x:auto;
+    /* Scrollbar invisível mas funcional */
+    scrollbar-width:none;
+  }
+  .ndays::-webkit-scrollbar{display:none}
+  .dpill{padding:3.5px 9px;font-size:9px;flex-shrink:0}
+
+  /* Hero */
+  .hero{min-height:100svh}
+  .htitle{font-size:clamp(3.2rem,18vw,5rem)}
+  .hsub{font-size:.8rem}
+  .hcouple{font-size:.92rem;margin-bottom:1.4rem}
+  .hstats{gap:1.1rem;margin-bottom:1.8rem}
+  .hs-v{font-size:1.7rem}
+  .hs-l{font-size:7.5px}
+  .hcta{padding:10px 24px;font-size:10px}
+
+  /* Timeline */
+  .tl{padding:1.8rem .8rem}
+  .tl-in{gap:0;min-width:0;width:100%;overflow-x:auto;scrollbar-width:none}
+  .tl-in::-webkit-scrollbar{display:none}
+  .ti{padding:0 .25rem}
+  .td{width:36px;height:36px;font-size:.9rem}
+  .tn{font-size:9px}
+  .ts{font-size:8px}
+  .tsep{min-width:10px}
+
+  /* Overview */
+  .ov{padding:3rem 1rem}
+  .ovg{grid-template-columns:1fr 1fr;gap:.7rem}
+  .ovc{padding:1.1rem .8rem}
+  .oi{font-size:1.4rem;margin-bottom:.45rem}
+  .ov2{font-size:1.2rem}
+  .ol{font-size:9.5px}
+  .st{font-size:1.6rem}
+
+  /* Filter bar */
+  .filt{
+    top:87px; /* nav wraps on mobile — adjust offset */
+    padding:.7rem .9rem;gap:5px;
+  }
+  .fc{padding:3.5px 10px;font-size:9.5px}
+
+  /* Day sections */
+  .day{padding:3.5rem 1rem}
+  .dh{gap:1rem;margin-bottom:1.8rem}
+  .db{width:48px;height:48px}
+  .db .dn{font-size:16px}
+  .db .dl{font-size:6.5px}
+  .dtit{font-size:1.4rem}
+  .dth{font-size:11px}
+  .dc{font-size:10px;padding:3.5px 10px}
+
+  /* Activity cards — full width stack */
+  .ag{grid-template-columns:1fr;gap:.75rem}
+  .ac{padding:1rem 1rem 1rem 1.25rem}
+  .ai{width:34px;height:34px;font-size:.95rem;border-radius:7px}
+  .an{font-size:12px}
+  .ad{font-size:10.5px}
+  .af{margin-top:8px}
+  .cat{font-size:8.5px;padding:2px 6px}
+  .ap{font-size:12px}
+  .gem{font-size:8px;padding:1.5px 6px}
+
+  /* Tips */
+  .tip{padding:.8rem .9rem}
+  .txt{font-size:11px}
+
+  /* Gems strip */
+  .gems-strip{padding:3rem 1rem}
+  .gems-grid{grid-template-columns:1fr}
+  .gem-card{padding:1rem}
+  .gc-ico{font-size:1.4rem;margin-bottom:.5rem}
+  .gc-title{font-size:.9rem}
+  .gc-desc{font-size:10.5px}
+
+  /* Transport */
+  .transp{padding:3rem 1rem}
+  .tpg{grid-template-columns:1fr;gap:.75rem}
+  .tpc{padding:1rem}
+  .tpn{font-size:12px}
+  .tpt{font-size:10.5px}
+  .tpp{font-size:11px}
+
+  /* Budget */
+  .budget{padding:3.5rem 1rem}
+  .bg{grid-template-columns:1fr;gap:2.5rem}
+  .brl{font-size:10.5px}
+  .bbig{font-size:1.55rem}
+  .bnote{font-size:9.5px}
+  .btpt{font-size:11px}
+  .btpx{font-size:10px}
+
+  /* Packing */
+  .pack{padding:3rem 1rem}
+  .pkg{grid-template-columns:1fr;gap:.85rem}
+  .pkc{padding:1rem}
+  .pkct{font-size:9.5px}
+  .pkl{font-size:10.5px}
+
+  /* Footer */
+  footer{padding:2rem 1rem}
+  .ftit{font-size:1.15rem}
+  footer p{font-size:10px}
+}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+
+<nav id="nav">
+  <span class="nlogo">🇨🇱 Chile 2027</span>
+  <div class="ndays">
+    <button class="dpill" onclick="gd(0)">D1 Chegada</button>
+    <button class="dpill" onclick="gd(1)">D2 Santiago</button>
+    <button class="dpill" onclick="gd(2)">D3 Neve</button>
+    <button class="dpill" onclick="gd(3)">D4 Neve+</button>
+    <button class="dpill" onclick="gd(4)">D5 Vinhos</button>
+    <button class="dpill" onclick="gd(5)">D6 Gala</button>
+  </div>
+  <div class="ncurr">
+    <button class="cbtn on" data-c="CLP" onclick="setCurr('CLP',this)">CLP</button>
+    <button class="cbtn" data-c="USD" onclick="setCurr('USD',this)">USD</button>
+    <button class="cbtn" data-c="BRL" onclick="setCurr('BRL',this)">BRL</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-mtn">
+    <svg viewBox="0 0 1440 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#04020E"/>
+          <stop offset="100%" stop-color="#12091C"/>
+        </linearGradient>
+      </defs>
+      <rect width="1440" height="420" fill="url(#sg)"/>
+      <path d="M0,420 L0,295 L72,265 L148,295 L225,235 L305,272 L400,195 L488,252 L565,220 L648,262 L735,185 L822,238 L910,205 L998,248 L1080,215 L1168,255 L1255,222 L1340,258 L1440,230 L1440,420 Z" fill="#1A1432" opacity=".95"/>
+      <path d="M0,420 L0,310 L85,272 L190,315 L278,228 L368,278 L468,172 L562,248 L660,212 L758,272 L855,162 L952,232 L1048,198 L1145,252 L1238,210 L1335,258 L1440,235 L1440,420 Z" fill="#2A1128" opacity=".97"/>
+      <polygon points="468,172 480,152 493,176" fill="rgba(230,245,255,0.82)"/>
+      <polygon points="855,162 867,144 880,166" fill="rgba(230,245,255,0.78)"/>
+      <polygon points="278,228 288,215 298,230" fill="rgba(230,245,255,0.58)"/>
+      <polygon points="1238,210 1248,198 1258,213" fill="rgba(230,245,255,0.52)"/>
+      <path d="M0,420 L0,328 L110,282 L235,330 L362,262 L488,318 L620,248 L752,315 L880,272 L1005,325 L1128,285 L1252,322 L1380,290 L1440,308 L1440,420 Z" fill="#15080E"/>
+      <path d="M0,420 L0,368 L170,340 L368,364 L560,342 L762,365 L958,344 L1152,362 L1340,348 L1440,358 L1440,420 Z" fill="#08030A"/>
+    </svg>
+  </div>
+  <div class="glow"></div>
+  <div class="hcont">
+    <span class="hflag">🇨🇱</span>
+    <p class="hey">Roteiro de Alta Gama · 2027</p>
+    <h1 class="htitle"><em>Chile</em></h1>
+    <p class="hsub">Santiago · Andes · Vale do Maipo · Vale de Casablanca</p>
+    <p class="hcouple">♥ Deborah &amp; Kaique</p>
+    <div class="hstats">
+      <div class="hs"><span class="hs-v">6</span><span class="hs-l">Dias</span></div>
+      <div class="hs"><span class="hs-v">5</span><span class="hs-l">Destinos</span></div>
+      <div class="hs"><span class="hs-v price" data-clp="2100000">CLP 2.100.000</span><span class="hs-l">Estim. casal</span></div>
+      <div class="hs"><span class="hs-v">∞</span><span class="hs-l">Memórias</span></div>
+    </div>
+    <button class="hcta" onclick="gd(0)">Explorar roteiro ↓</button>
+  </div>
+  <div class="scr"><span>scroll</span><div class="sline"></div></div>
+</section>
+
+<!-- TIMELINE -->
+<div class="tl">
+  <div class="tl-in">
+    <div class="ti ti0" onclick="gd(0)"><div class="td">✈️</div><div class="tn">Dia 1</div><div class="ts">Chegada</div></div>
+    <div class="tsep"></div>
+    <div class="ti ti1" onclick="gd(1)"><div class="td">🏙</div><div class="tn">Dia 2</div><div class="ts">Santiago</div></div>
+    <div class="tsep"></div>
+    <div class="ti ti2" onclick="gd(2)"><div class="td">⛷</div><div class="tn">Dia 3</div><div class="ts">Valle Nevado</div></div>
+    <div class="tsep"></div>
+    <div class="ti ti3" onclick="gd(3)"><div class="td">🎿</div><div class="tn">Dia 4</div><div class="ts">Farellones</div></div>
+    <div class="tsep"></div>
+    <div class="ti ti4" onclick="gd(4)"><div class="td">🍷</div><div class="tn">Dia 5</div><div class="ts">Maipo</div></div>
+    <div class="tsep"></div>
+    <div class="ti ti5" onclick="gd(5)"><div class="td">🌿</div><div class="tn">Dia 6</div><div class="ts">Casablanca</div></div>
+  </div>
+</div>
+
+<!-- OVERVIEW -->
+<section class="ov">
+  <div class="inn">
+    <p class="sey">Visão Geral</p>
+    <h2 class="st">A viagem em números</h2>
+    <div class="ovg">
+      <div class="ovc"><span class="oi">🏨</span><span class="ov2 price" data-clp="648000">CLP 648.000</span><span class="ol">Hotel 6 noites (casal)</span></div>
+      <div class="ovc"><span class="oi">🍽</span><span class="ov2 price" data-clp="580000">CLP 580.000</span><span class="ol">Gastronomia estimada</span></div>
+      <div class="ovc"><span class="oi">🎿</span><span class="ov2 price" data-clp="680000">CLP 680.000</span><span class="ol">Atividades &amp; passeios</span></div>
+      <div class="ovc"><span class="oi">🚌</span><span class="ov2 price" data-clp="170000">CLP 170.000</span><span class="ol">Transporte local</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER -->
+<div class="filt">
+  <span class="fl">Filtrar:</span>
+  <button class="fc on" data-f="all" onclick="doF('all',this)">Tudo</button>
+  <button class="fc" data-f="food" onclick="doF('food',this)">🍽 Gastronomia</button>
+  <button class="fc" data-f="nature" onclick="doF('nature',this)">🌿 Natureza</button>
+  <button class="fc" data-f="culture" onclick="doF('culture',this)">🏛 Cultura</button>
+  <button class="fc" data-f="wine" onclick="doF('wine',this)">🍷 Vinhos</button>
+  <button class="fc" data-f="ski" onclick="doF('ski',this)">⛷ Ski &amp; Neve</button>
+  <button class="fc" data-f="hotel" onclick="doF('hotel',this)">🚌 Logística</button>
+</div>
+
+<!-- DAY 1 -->
+<section class="day d0" id="day-0">
+  <div class="inn">
+    <div class="dh">
+      <div class="db"><span class="dn">01</span><span class="dl">Dia</span></div>
+      <div class="dtw"><h2 class="dtit">Chegada &amp; Alta Vista</h2><p class="dth">SCL · Providencia · Linda Brazil Chile · Sky Costanera · Baco Bistrot</p></div>
+      <span class="dc price" data-clp="195000">~CLP 195.000 casal</span>
+    </div>
+    <div class="ag">
+      <div class="ac" data-cat="hotel">
+        <div class="ai">✈️</div>
+        <div class="ab">
+          <div class="an">Transfer Aeroporto SCL → Providencia</div>
+          <div class="ad">Transfer privado por veículo (até 4 pessoas) com agências locais. Muito mais confortável que Uber na chegada com malas pesadas. Tarifa fixa por veículo, sem surpresas.</div>
+          <div class="af"><span class="cat ch">Logística</span><span class="ap price" data-clp="37500">CLP 37.500</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="hotel">
+        <div class="ai">🏨</div>
+        <div class="ab">
+          <div class="an">Hospedagem · Bairro Providencia (6 noites)</div>
+          <div class="ad">Opções recomendadas: <strong>Almasur Providencia</strong> (piscina sazonal, moderno), <strong>Mito Casa Hotel</strong> (boutique charmoso) ou <strong>Eurotel Providencia</strong> (melhor custo-benefício). Bairro mais seguro e bem localizado de Santiago.</div>
+          <div class="af"><span class="cat ch">Hospedagem</span><span class="ap price" data-clp="108000">CLP 108.000/noite</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="hotel">
+        <div class="ai">🧥</div>
+        <div class="ab">
+          <div class="an">Linda Brazil Chile · Retirada das roupas de neve</div>
+          <div class="ad">Rua Suecia 283, Piso -1, Providencia. Reserve online antes da viagem e retire na loja logo após o check-in. Use o cupom <strong>NOSNOCHILE</strong> para 10% de desconto. Preço na cidade é muito menor que no resort!</div>
+          <div class="af"><span class="cat ch">Logística</span><span class="ap">a partir de R$400/dia</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="culture">
+        <div class="ai">🌆</div>
+        <div class="ab">
+          <div class="gem">⭐ Exclusivo — O mais alto da América Latina</div>
+          <div class="an">Sky Costanera · 300m de altitude</div>
+          <div class="ad">Plataforma panorâmica de 360° no 61º e 62º andares da Gran Torre Costanera. Vista dos Andes ao pôr do sol + drinques no Sky 300 Bar. Aberto diariamente até as 22h. A melhor introdução a Santiago.</div>
+          <div class="af"><span class="cat cc">Cultura</span><span class="ap price" data-clp="46000">CLP 23.000 p.p.</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🥂</div>
+        <div class="ab">
+          <div class="an">Jantar · Baco Vino y Bistrot (Providencia)</div>
+          <div class="ad">Bistronomia franco-chilena refinada com excelente carta de vinhos locais. A 5 minutos a pé do hotel. Jantar romântico de boas-vindas sem stress após o voo. Ambiente caloroso e sofisticado.</div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="60000">CLP 60.000 casal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="tip">
+      <span class="tic">💳</span>
+      <p class="txt"><strong>Novidade de 2026:</strong> O metrô de Santiago agora aceita cartões Visa e Mastercard por <strong>aproximação nas catracas</strong> — sem precisar do cartão Bip! nas linhas de metrô. Para ônibus Red, ainda é necessário o Bip! físico (CLP 1.550 nas bilheterias). Tarifa pico: CLP 895 · Vale: CLP 815 · Baixo: CLP 735.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DAY 2 -->
+<section class="day d1" id="day-1">
+  <div class="inn">
+    <div class="dh">
+      <div class="db"><span class="dn">02</span><span class="dl">Dia</span></div>
+      <div class="dtw"><h2 class="dtit">Santiago Cultural</h2><p class="dth">Funicular · Bellavista · Templo Bahá'í · Como Água para Chocolate</p></div>
+      <span class="dc price" data-clp="105000">~CLP 105.000 casal</span>
+    </div>
+    <div class="ag">
+      <div class="ac" data-cat="nature">
+        <div class="ai">🚡</div>
+        <div class="ab">
+          <div class="an">Funicular + Teleférico · Cerro San Cristóbal</div>
+          <div class="ad">Suba no funicular art déco partindo do Bellavista (CLP 3.000 ida) e desça de teleférico com chegada direto em Providencia (CLP 5.500 retorno). Vista 360° dos Andes. Melhor às 8h pela claridade.</div>
+          <div class="af"><span class="cat cn">Natureza</span><span class="ap price" data-clp="9500">CLP 9.500 casal</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🦙</div>
+        <div class="ab">
+          <div class="an">Almoço · Tambo (Pátio Bellavista)</div>
+          <div class="ad">Cozinha peruana, nikkei e chifa num ambiente descontraído do Bellavista. Mostre que seguem o blog "Nós no Chile" para ganhar <strong>10% de desconto</strong> ou um Pisco Sour de cortesia. Autêntico e gostoso.</div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="30000">CLP 15.000 p.p.</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="culture">
+        <div class="ai">🎨</div>
+        <div class="ab">
+          <div class="an">Barrio Bellavista · Grafites &amp; La Chascona</div>
+          <div class="ad">O bairro mais boêmio de Santiago: murais incríveis, galerias independentes e cafés charmosos. A La Chascona é a extravagante casa-museu de Pablo Neruda — imperdível para quem aprecia arte e poesia.</div>
+          <div class="af"><span class="cat cc">Cultura</span><span class="ap fr">Gratuito</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="culture">
+        <div class="ai">🕌</div>
+        <div class="ab">
+          <div class="gem">✨ Gratuito · O pôr do sol mais bonito de Santiago</div>
+          <div class="an">Templo Bahá'í da América do Sul</div>
+          <div class="ad">Em Peñalolén: pétalas de vidro e mármore translúcido que capturam a luz solar e irradiam suavidade ao anoitecer. Entrada franca. Silêncio e celular proibidos no interior. Acesso por Uber (25–40 min). Cheguem às 17h para aproveitar o jardim no pôr do sol.</div>
+          <div class="af"><span class="cat cc">Cultura</span><span class="ap fr">Gratuito</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🌹</div>
+        <div class="ab">
+          <div class="an">Jantar · Como Água para Chocolate (Bellavista)</div>
+          <div class="ad">Restaurante íntimo e lúdico com culinária criativa de acento afrodisíaco. Atmosfera iluminada por velas, decoração poética e um ambiente feito sob medida para casais apaixonados. Uma noite encantadora.</div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="40000">CLP 20.000 p.p.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="tip">
+      <span class="tic">🕌</span>
+      <p class="txt"><strong>Templo Bahá'í:</strong> Leve um casaco leve — o vento de altitude em Peñalolén é frio mesmo no verão. Proibido celular e comida no interior. Os jardins externos são livres e igualmente lindos ao pôr do sol. Uma das visitas mais surpreendentes e inesquecíveis do Chile.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DAY 3 -->
+<section class="day d2" id="day-2">
+  <div class="inn">
+    <div class="dh">
+      <div class="db"><span class="dn">03</span><span class="dl">Dia</span></div>
+      <div class="dtw"><h2 class="dtit">Valle Nevado · Alta Montanha</h2><p class="dth">3.025m · 39 pistas · 9 teleféricos · Ski · Snowboard · Almoço nos deques</p></div>
+      <span class="dc price" data-clp="374000">~CLP 374.000 casal</span>
+    </div>
+    <div class="ag">
+      <div class="ac" data-cat="hotel">
+        <div class="ai">🚐</div>
+        <div class="ab">
+          <div class="an">Transfer agência → Valle Nevado (ida/volta)</div>
+          <div class="ad">Van especializada com saída às 7h30 do hotel. Inclui seguro de passageiros e guia trilíngue. A estrada andina é um espetáculo — 60km de curvas sinuosas revelando os Andes de perto. Reserve junto ao day pass.</div>
+          <div class="af"><span class="cat ch">Logística</span><span class="ap price" data-clp="80000">CLP 40.000 p.p.</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="ski">
+        <div class="ai">⛷</div>
+        <div class="ab">
+          <div class="an">Passe Diário Valle Nevado + Cartão Valle Plus</div>
+          <div class="ad">Day pass com desconto via canais autorizados online: CLP 65.100 p.p. (vs CLP 93.000 na bilheteria!). Mais o cartão Valle Plus obrigatório: CLP 6.000 p.p. 39 pistas de todos os níveis, 9 teleféricos. Reserve com antecedência.</div>
+          <div class="af"><span class="cat cs">Ski</span><span class="ap price" data-clp="142200">CLP 142.200 casal</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="ski">
+        <div class="ai">🎿</div>
+        <div class="ab">
+          <div class="an">Combo Aula Coletiva + Aluguel de Equipamentos</div>
+          <div class="ad">2h de aula coletiva com instrutor + botas + esquis + bastões. Temporada baixa: CLP 31.000 p.p. · Alta: CLP 36.000 p.p. Para iniciantes, as aulas são essenciais — aprende-se rápido e o dia todo fica muito mais divertido e seguro.</div>
+          <div class="af"><span class="cat cs">Ski</span><span class="ap price" data-clp="67000">CLP 67.000 casal</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🏔</div>
+        <div class="ab">
+          <div class="an">Almoço · Deques da base · Valle Nevado</div>
+          <div class="ad">Almoço ao ar livre nos deques ensolarados da base hoteleira a 3.000m de altitude. Sopas quentes, pratos fartos e vinho quente enquanto esquiadores descem ao fundo. Vista única e inesquecível dos Andes.</div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="60000">~CLP 60.000 casal</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🍝</div>
+        <div class="ab">
+          <div class="an">Jantar · Da Noi (Barrio Italia)</div>
+          <div class="ad">Cantina italiana acolhedora no charmoso Barrio Italia. Massas generosas e o imperdível canelone de siri. Preço muito acessível para a qualidade. Ideal para recuperar as energias após o dia na neve.</div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="25000">CLP 25.000 casal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="tip">
+      <span class="tic">🧥</span>
+      <p class="txt"><strong>Dica de ouro — Linda Brazil Chile:</strong> Alugue as roupas de neve já no Dia 1 (logo após o check-in) na loja da Rua Suecia 283. Os preços são <em>significativamente mais baratos</em> que no resort. Kit completo (jaqueta + calça + botas + luvas) a partir de R$400/dia. Apenas o ajuste de equipamentos no resort custa CLP 46.000!</p>
+    </div>
+  </div>
+</section>
+
+<!-- DAY 4 -->
+<section class="day d3" id="day-3">
+  <div class="inn">
+    <div class="dh">
+      <div class="db"><span class="dn">04</span><span class="dl">Dia</span></div>
+      <div class="dtw"><h2 class="dtit">Farellones · Neve Recreativa</h2><p class="dth">Tubing · Tirolesa · Fat Bike · Parque Bicentenário · Mestizo</p></div>
+      <span class="dc price" data-clp="200000">~CLP 200.000 casal</span>
+    </div>
+    <div class="ag">
+      <div class="ac" data-cat="ski">
+        <div class="ai">🎉</div>
+        <div class="ab">
+          <div class="an">Parques de Farellones · Ingresso completo</div>
+          <div class="ad">Perfil mais recreativo que o Valle Nevado. Um ingresso para tubing ilimitado + tirolesa de alta velocidade + fat bike na neve + esquibunda. Altitude menor — neve derrete mais rápido, então confirme a temporada. Online: CLP 61.000 (alta) / CLP 51.000 (baixa) por pessoa.</div>
+          <div class="af"><span class="cat cs">Neve</span><span class="ap price" data-clp="122000">CLP 122.000 casal (online alta)</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="nature">
+        <div class="ai">🌿</div>
+        <div class="ab">
+          <div class="an">Parque Bicentenário (Vitacura) · Fim de tarde</div>
+          <div class="ad">Parque elegante às margens do Rio Mapocho no bairro mais sofisticado de Santiago. Flamingos no lago, Andes ao fundo, pôr do sol dourado. Uma caminhada de mãos dadas perfeita para a transição para o jantar.</div>
+          <div class="af"><span class="cat cn">Natureza</span><span class="ap fr">Gratuito</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🥩</div>
+        <div class="ab">
+          <div class="an">Jantar · Mestizo (Parque Bicentenário, Vitacura)</div>
+          <div class="ad">Arquitetura marcante com colunas de rocha natural e terraço sofisticado de frente para o parque iluminado. Cortes finos de carne, risoto de frutos do mar e coquetelaria autoral. Use <em>"Restaurante Mestizo Parque Bicentenario"</em> nos apps de transporte.</div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="50000">CLP 25.000 p.p.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="tip">
+      <span class="tic">⚠️</span>
+      <p class="txt"><strong>Atenção no transporte ao Mestizo:</strong> Sempre insira a localização exata como <em>"Restaurante Mestizo Parque Bicentenario"</em> no Uber. Há outra área com nome semelhante em Santiago que fica muito longe — erro comum que gera corridas caras e demora. Dica diretamente do PDF de planejamento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DAY 5 -->
+<section class="day d4" id="day-4">
+  <div class="inn">
+    <div class="dh">
+      <div class="db"><span class="dn">05</span><span class="dl">Dia</span></div>
+      <div class="dtw"><h2 class="dtit">Vale do Maipo · Tradição Vitivinícola</h2><p class="dth">Santa Rita · Museu Andino · Carruagem · Carménère · Giratorio Panorâmico</p></div>
+      <span class="dc price" data-clp="320000">~CLP 320.000 casal</span>
+    </div>
+    <div class="ag">
+      <div class="ac" data-cat="culture">
+        <div class="ai">🏛</div>
+        <div class="ab">
+          <div class="an">Viña Santa Rita · Museu Andino (manhã)</div>
+          <div class="ad">Acervo arqueológico extraordinário dentro da propriedade histórica da Santa Rita — <strong>entrada totalmente gratuita</strong>. Artefatos pré-colombianos de toda a América do Sul em contexto impecável. Jardins centenários e Parque Centenário.</div>
+          <div class="af"><span class="cat cc">Cultura</span><span class="ap fr">Gratuito</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🍽</div>
+        <div class="ab">
+          <div class="an">Almoço · Restaurante Doña Paula (Santa Rita)</div>
+          <div class="ad">Almoço harmonizado com vinhos locais em ambiente colonial histórico dentro da propriedade. Carnes nobres, frutos do mar e sobremesas típicas chilenas com o Parque Centenário como cenário.</div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="60000">~CLP 60.000 casal</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="wine">
+        <div class="ai">🐴</div>
+        <div class="ab">
+          <div class="gem">🏆 O tour mais romântico do Vale do Maipo</div>
+          <div class="an">Santa Rita · Tour Carménère Premium</div>
+          <div class="ad">Passeio de carruagem pelos vinhedos centenários + visita técnica à produção + degustação ultra-premium de vinhos de guarda harmonizados com queijos nobres. 1h30. Uma das experiências mais memoráveis da viagem.</div>
+          <div class="af"><span class="cat cw">Vinhos</span><span class="ap price" data-clp="130000">CLP 65.000 p.p.</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🌀</div>
+        <div class="ab">
+          <div class="gem">🌀 Restaurante giratório — única experiência assim</div>
+          <div class="an">Jantar · Giratorio (Providencia)</div>
+          <div class="ad">A estrutura gira suavemente enquanto vocês jantam com vista de 360° dos Andes e de Santiago iluminada. Destaques do menu: Risoto Giratorio de mascarpone com filé (CLP 23.800), Pulpo Grillado ao olivo (CLP 24.500) e Ostiones ao parmesão (CLP 19.800).</div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="47600">~CLP 47.600 casal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="tip">
+      <span class="tic">🍷</span>
+      <p class="txt"><strong>O Carménère:</strong> Esta uva é o símbolo do Chile — foi "perdida" na Europa por séculos e redescoberta aqui em 1994. O Tour Carménère da Santa Rita também inclui um passeio de <strong>carruagem pelos vinhedos</strong> — é possivelmente a experiência mais romântica de todo o roteiro. Não pule!</p>
+    </div>
+  </div>
+</section>
+
+<!-- DAY 6 -->
+<section class="day d5" id="day-5">
+  <div class="inn">
+    <div class="dh">
+      <div class="db"><span class="dn">06</span><span class="dl">Dia</span></div>
+      <div class="dtw"><h2 class="dtit">Vale de Casablanca &amp; Despedida Épica</h2><p class="dth">Emiliana Orgânica · Casas del Bosque · Tanino · Boragó · Menu Endémica</p></div>
+      <span class="dc price" data-clp="855000">~CLP 855.000 casal</span>
+    </div>
+    <div class="ag">
+      <div class="ac" data-cat="wine">
+        <div class="ai">🦙</div>
+        <div class="ab">
+          <div class="gem">🌱 Maior vinícola orgânica do Chile · Alpacas!</div>
+          <div class="an">Viña Emiliana · Tour Gê (Vale de Casablanca)</div>
+          <div class="ad">Caminhada pelos vinhedos biodinâmicos com alpacas e galinhas que controlam pragas naturalmente. Tour Gê inclui degustação de 5 rótulos de prestígio, incluindo o ícone Gê. Clima costeiro fresco — completamente diferente do Vale do Maipo.</div>
+          <div class="af"><span class="cat ce">Orgânico</span><span class="ap price" data-clp="95980">CLP 47.990 p.p.</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="wine">
+        <div class="ai">🏡</div>
+        <div class="ab">
+          <div class="an">Viña Casas del Bosque + Restaurante Tanino</div>
+          <div class="ad">Vinícola boutique com precisão técnica reconhecida. Tour Aromas (CLP 38.000 p.p.) nos vinhedos e adegas + almoço gourmet no Tanino — um dos restaurantes mais aclamados integrados a uma vinícola na América do Sul. Reserva obrigatória.</div>
+          <div class="af"><span class="cat cw">Vinhos</span><span class="ap price" data-clp="155000">~CLP 155.000 casal</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="food">
+        <div class="ai">🌟</div>
+        <div class="ab">
+          <div class="gem">🌍 Top 50 Melhores Restaurantes do Mundo</div>
+          <div class="an">Jantar · Boragó · Menu Endémica</div>
+          <div class="ad">O ápice gastronômico do roteiro. Chef Rodolfo Guzmán: 12 a 18 preparações com ingredientes dos ecossistemas extremos do Chile — Patagônia, Atacama, Valdivia. Água de chuva patagônica, laticínios próprios. Uma viagem geográfica pelo paladar. <strong>Reserve 30–45 dias antes!</strong></div>
+          <div class="af"><span class="cat cf">Gastronomia</span><span class="ap price" data-clp="398000">CLP 199.000 p.p.</span></div>
+        </div>
+      </div>
+      <div class="ac" data-cat="wine">
+        <div class="ai">🍾</div>
+        <div class="ab">
+          <div class="an">Boragó · Harmonização de Vinhos (opcional)</div>
+          <div class="ad">5 a 6 taças de vinhos chilenos raros e de pequenas produções, selecionadas pelo sommelier para acompanhar cada tempo do menu Endémica. Transforma o jantar em uma experiência sensorial completa e inesquecível.</div>
+          <div class="af"><span class="cat cw">Vinhos</span><span class="ap price" data-clp="198000">CLP 99.000 p.p.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="tip">
+      <span class="tic">⭐</span>
+      <p class="txt"><strong>Sobre o Boragó:</strong> O menu Endémica foca mais no conceito artístico e científico que no conforto sensorial imediato — ingredientes muito inusitados (algas de profundidade, plantas desérticas). É uma experiência de fronteira culinária. Se preferirem algo mais clássico para a despedida, o <strong>Baco Vino y Bistrot</strong> (Dia 1) é igualmente especial e aceita reservas de última hora.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GEMS SECTION -->
+<section class="gems-strip">
+  <div class="inn">
+    <p class="sey" style="color:var(--gold)">Joias do Roteiro</p>
+    <h2 class="st" style="color:#fff">Experiências únicas no mundo</h2>
+    <div class="gems-grid">
+      <div class="gem-card">
+        <div class="gc-ico">🌀</div>
+        <div class="gc-title">Giratorio</div>
+        <div class="gc-desc">Jantar num restaurante que gira 360°, com os Andes iluminados ao fundo. Não existe nada igual em Santiago.</div>
+        <span class="gc-badge">Dia 5 · Providencia</span>
+      </div>
+      <div class="gem-card">
+        <div class="gc-ico">🕌</div>
+        <div class="gc-title">Templo Bahá'í</div>
+        <div class="gc-desc">Arquitetura de vidro e mármore translúcido, gratuito, o pôr do sol mais bonito de Santiago — e quase ninguém conhece.</div>
+        <span class="gc-badge">Dia 2 · Gratuito</span>
+      </div>
+      <div class="gem-card">
+        <div class="gc-ico">🏙</div>
+        <div class="gc-title">Sky Costanera</div>
+        <div class="gc-desc">300 metros de altura no edifício mais alto da América Latina. Santiago e os Andes sob seus pés no pôr do sol.</div>
+        <span class="gc-badge">Dia 1 · CLP 23.000 p.p.</span>
+      </div>
+      <div class="gem-card">
+        <div class="gc-ico">🦙</div>
+        <div class="gc-title">Emiliana + Alpacas</div>
+        <div class="gc-desc">A única vinícola onde alpacas e galinhas trabalham nos vinhedos. Clima costeiro fresco, vinhos orgânicos icônicos.</div>
+        <span class="gc-badge">Dia 6 · Vale de Casablanca</span>
+      </div>
+      <div class="gem-card">
+        <div class="gc-ico">🐴</div>
+        <div class="gc-title">Tour de Carruagem</div>
+        <div class="gc-desc">Passeio de carruagem pelos vinhedos centenários da Santa Rita seguido de degustação ultra-premium com queijos nobres.</div>
+        <span class="gc-badge">Dia 5 · Vale do Maipo</span>
+      </div>
+      <div class="gem-card">
+        <div class="gc-ico">🌟</div>
+        <div class="gc-title">Boragó · Top 50</div>
+        <div class="gc-desc">18 preparações com ingredientes dos ecossistemas extremos do Chile. Uma obra de arte gastronômica que encerra a viagem.</div>
+        <span class="gc-badge">Dia 6 · Reserve 45 dias antes</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPORT -->
+<section class="transp">
+  <div class="inn">
+    <p class="sey">Como se locomover</p>
+    <h2 class="st">Transporte em Santiago</h2>
+    <div class="tpg">
+      <div class="tpc">
+        <div class="tpi">💳</div>
+        <div class="tpn">Metrô · Sem Bip! nas catracas</div>
+        <div class="tpt">Desde fevereiro de 2026, use cartão Visa ou Mastercard por aproximação direto nas catracas das linhas de metrô. Sem fila, sem Bip!.</div>
+        <div class="tpp price" data-clp="895">Pico: CLP 895 · Vale: CLP 815 · Baixo: CLP 735</div>
+      </div>
+      <div class="tpc">
+        <div class="tpi">🚌</div>
+        <div class="tpn">Ônibus Red · Cartão Bip!</div>
+        <div class="tpt">Para os ônibus urbanos (Buses Red) ainda é necessário o Bip! físico (CLP 1.550). Compre na bilheteria do metrô no primeiro dia. Tarifa única independente do horário.</div>
+        <div class="tpp price" data-clp="795">CLP 795 · tarifa única</div>
+      </div>
+      <div class="tpc">
+        <div class="tpi">📱</div>
+        <div class="tpn">Uber &amp; Apps</div>
+        <div class="tpt">Funciona muito bem em Santiago. Indispensável para Templo Bahá'í (Peñalolén), Mestizo (Vitacura) e para retornar do Giratorio à noite.</div>
+        <div class="tpp">CLP 3.000–15.000 por corrida</div>
+      </div>
+      <div class="tpc">
+        <div class="tpi">✈️</div>
+        <div class="tpn">Transfer Aeroporto SCL</div>
+        <div class="tpt">Transfer privado por veículo (até 4 pessoas) com agência local. Muito mais confiável que Uber para chegada/saída com malas. Reserve com antecedência.</div>
+        <div class="tpp price" data-clp="37500">CLP 35.000–40.000/veículo</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUDGET -->
+<section class="budget">
+  <div class="inn">
+    <p class="sey" style="color:var(--gold)">Planejamento Financeiro</p>
+    <h2 class="st">Estimativa de gastos</h2>
+    <div class="bg">
+      <div>
+        <div class="bbs" id="bbars">
+          <div><div class="brl"><span>🏨 Hospedagem (6 noites)</span><span class="bv price" data-clp="648000">CLP 648.000</span></div><div class="btr"><div class="bf" style="width:77%"></div></div></div>
+          <div><div class="brl"><span>🎿 Ski, neve e montanha</span><span class="bv price" data-clp="490000">CLP 490.000</span></div><div class="btr"><div class="bf" style="width:58%"></div></div></div>
+          <div><div class="brl"><span>🍷 Vinícolas e wine tours</span><span class="bv price" data-clp="380000">CLP 380.000</span></div><div class="btr"><div class="bf" style="width:45%"></div></div></div>
+          <div><div class="brl"><span>🍽 Gastronomia</span><span class="bv price" data-clp="580000">CLP 580.000</span></div><div class="btr"><div class="bf" style="width:69%"></div></div></div>
+          <div><div class="brl"><span>🚌 Transporte local</span><span class="bv price" data-clp="170000">CLP 170.000</span></div><div class="btr"><div class="bf" style="width:20%"></div></div></div>
+          <div><div class="brl"><span>🎁 Compras e extras</span><span class="bv price" data-clp="100000">CLP 100.000</span></div><div class="btr"><div class="bf" style="width:12%"></div></div></div>
+        </div>
+        <div class="btot">
+          <div class="btr2"><span>Sem Boragó (mínimo)</span><span class="price" data-clp="1400000">CLP 1.400.000</span></div>
+          <div class="btr2"><span>Total médio (casal)</span><span class="price" data-clp="2100000">CLP 2.100.000</span></div>
+          <div class="btr2"><span>Com Boragó completo</span><span class="price" data-clp="2700000">CLP 2.700.000</span></div>
+          <div class="bbig price" data-clp="2100000">CLP 2.100.000</div>
+          <p class="bnote">Estimativa média · 2 pessoas · Sem passagem aérea</p>
+          <p class="bnote">✈️ GRU ↔ SCL: R$1.600–2.500 p.p. LATAM direto (2h40) · Reserve 4–6 meses antes</p>
+          <p class="bnote">💡 Gorjeta: 10% em restaurantes é o padrão esperado no Chile</p>
+        </div>
+      </div>
+      <div class="btips">
+        <div class="btp"><div class="btpt">📅 Melhor época para ir</div><div class="btpx">Ski garantido: julho–agosto. Clima ameno + tudo aberto: setembro–outubro. Evitem janeiro/fevereiro — verão quente em Santiago, ski encerrado.</div></div>
+        <div class="btp"><div class="btpt">💳 Pagamentos inteligentes</div><div class="btpx">Cartão internacional (Visa/Mastercard) aceito em quase tudo. Saque pesos em ATMs BCI ou Santander — taxa melhor que aeroporto. CLP em espécie para gorjetas e pequenos comércios.</div></div>
+        <div class="btp"><div class="btpt">📋 Reserve com antecedência</div><div class="btpx">Boragó: 30–45 dias (obrigatório). Valle Nevado online: até 30% mais barato. Tours premium Santa Rita/Emiliana: 2–3 semanas. Linda Brazil Chile: antes de viajar.</div></div>
+        <div class="btp"><div class="btpt">🍷 Trazendo vinhos</div><div class="btpx">Trazer vinhos na bagagem despachada é legal e muito comum. Use wine carriers de neoprene (a partir de R$50) e bubble wrap. Leve mala extra só para os vinhos — vale muito!</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKING -->
+<section class="pack">
+  <div class="inn">
+    <p class="sey">Não esquecer!</p>
+    <h2 class="st">Lista de Bagagem Interativa</h2>
+    <div class="pkg" id="pkg">
+      <div class="pkc">
+        <div class="pkct">☃️ Neve &amp; Montanha</div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Protetor solar FPS 50+ (neve reflete UV!)</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Óculos de ski / sol polarizado</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Gorro e luvas térmicas</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Roupas base térmicas (camadas)</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Casaco leve (para Templo Bahá'í)</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Meias de lã (2–3 pares)</span></div>
+      </div>
+      <div class="pkc">
+        <div class="pkct">📄 Documentos Essenciais</div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Passaporte (validade 6+ meses)</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Seguro viagem ativo</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Confirmação do Boragó</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Reserva Linda Brazil Chile</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Cartão de crédito internacional</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Reservas do hotel salvas offline</span></div>
+      </div>
+      <div class="pkc">
+        <div class="pkct">🔌 Eletrônicos</div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Adaptador tipo L (padrão do Chile)</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Power bank / carregador portátil</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Câmera ou GoPro para a neve</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Chip internacional ou eSIM Chile</span></div>
+      </div>
+      <div class="pkc">
+        <div class="pkct">🍷 Vinhos na mala</div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Wine carrier de neoprene (2x)</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Bubble wrap para proteção</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Mala extra despachada para os vinhos</span></div>
+        <div class="pki" onclick="tpk(this)"><div class="pkb"></div><span class="pkl">Lista anotada de garrafas compradas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p class="ftit">🇨🇱 Boa viagem, Deborah &amp; Kaique!</p>
+  <p>Roteiro de Alta Gama · Chile 2027 · Santiago · Andes · Vale do Maipo · Vale de Casablanca</p>
+  <p>Preços em CLP (Peso Chileno) · 1 USD ≈ CLP 940 · 1 BRL ≈ CLP 162 · Câmbio estimado 2026–2027</p>
+  <p style="margin-top:.5rem">Feito com <span class="fh">♥</span> para a viagem dos sonhos de vocês</p>
+</footer>
+
+<script>
+// STARS
+const cv=document.getElementById('stars'),cx=cv.getContext('2d');let st=[];
+function iS(){cv.width=window.innerWidth;cv.height=window.innerHeight;st=Array.from({length:260},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height*.72,r:Math.random()*1.15+.12,a:Math.random()*.9+.08,sp:Math.random()*.008+.002,ph:Math.random()*Math.PI*2}));}
+function dS(t){cx.clearRect(0,0,cv.width,cv.height);st.forEach(s=>{const al=s.a*(.4+.6*Math.sin(t*s.sp*60+s.ph));cx.beginPath();cx.arc(s.x,s.y,s.r,0,Math.PI*2);cx.fillStyle=`rgba(255,252,215,${al})`;cx.fill();});requestAnimationFrame(tt=>dS(tt/1e3));}
+iS();dS(0);window.addEventListener('resize',iS);
+
+// PARALLAX MOUNTAINS
+window.addEventListener('scroll',()=>{const y=window.scrollY;const m=document.querySelector('.hero-mtn');if(m)m.style.transform=`translateY(${y*.28}px)`;},{passive:true});
+
+// CURRENCY
+let curr='CLP';
+const RATES={CLP:1,USD:940,BRL:162};
+const SYMS={CLP:'CLP ',USD:'US$ ',BRL:'R$ '};
+document.querySelectorAll('.price[data-clp]').forEach(el=>el.dataset.orig=el.textContent);
+
+function setCurr(c,btn){
+  curr=c;
+  document.querySelectorAll('.cbtn').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.price[data-clp]').forEach(el=>{
+    const clp=parseFloat(el.dataset.clp);
+    if(isNaN(clp)){el.textContent=el.dataset.orig;return;}
+    if(c==='CLP'){el.textContent=el.dataset.orig;return;}
+    const v=Math.round(clp/RATES[c]);
+    const sym=SYMS[c];
+    el.textContent=el.dataset.orig.replace(/CLP\s*[\d.]+/g,sym+v.toLocaleString('pt-BR'));
+  });
+}
+
+// SCROLL NAV — offset adapts to nav height
+function gd(n){
+  const el=document.getElementById('day-'+n);if(!el)return;
+  const navH=document.getElementById('nav').offsetHeight;
+  const filterH=document.querySelector('.filt')?document.querySelector('.filt').offsetHeight:0;
+  const top=el.getBoundingClientRect().top+window.scrollY-(navH+filterH+8);
+  window.scrollTo({top,behavior:'smooth'});
+  sP(n);
+}
+function sP(n){document.querySelectorAll('.dpill').forEach((p,i)=>p.classList.toggle('on',i===n));}
+const dEls=[0,1,2,3,4,5].map(n=>document.getElementById('day-'+n));
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY+180;let cur=-1;
+  dEls.forEach((el,i)=>{if(el&&el.offsetTop<=y)cur=i;});
+  if(cur>=0)sP(cur);
+},{passive:true});
+
+// FILTER
+function doF(f,btn){
+  document.querySelectorAll('.fc').forEach(c=>c.classList.remove('on'));btn.classList.add('on');
+  document.querySelectorAll('.ac').forEach(c=>{
+    c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';
+  });
+}
+
+// SCROLL REVEAL
+const ro=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis');});},{threshold:.07});
+document.querySelectorAll('.day').forEach(s=>ro.observe(s));
+
+// BUDGET BARS
+const bo=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.querySelectorAll('.bf').forEach(b=>b.classList.add('anim'));});},{threshold:.2});
+const bb=document.getElementById('bbars');if(bb)bo.observe(bb);
+
+// DYNAMIC FILTER TOP (adapts to nav height on mobile wrap)
+function setFiltTop(){
+  const navH=document.getElementById('nav').offsetHeight;
+  const filt=document.querySelector('.filt');
+  if(filt)filt.style.top=navH+'px';
+}
+setFiltTop();
+window.addEventListener('resize',setFiltTop);
+
+// PACKING
+function tpk(item){
+  item.classList.toggle('ck');
+  item.querySelector('.pkb').textContent=item.classList.contains('ck')?'✓':'';
+  upProg(item.closest('.pkc'));
+}
+function upProg(cat){
+  const all=cat.querySelectorAll('.pki'),done=cat.querySelectorAll('.pki.ck').length;
+  let p=cat.querySelector('.pkprog');
+  if(!p){
+    p=document.createElement('div');p.className='pkprog';
+    p.innerHTML='<span class="pkt"></span><div class="pkbar"><div class="pkfill"></div></div>';
+    cat.appendChild(p);
+  }
+  p.querySelector('.pkt').textContent=done+'/'+all.length+' itens';
+  p.querySelector('.pkfill').style.width=(done/all.length*100)+'%';
+}
+</script>
+</body>
+</html>
